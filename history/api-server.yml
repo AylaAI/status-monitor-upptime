@@ -1,7 +1,7 @@
 url: $AYLA_STATUS_ENDPOINT
 status: up
 code: 200
-responseTime: 755
-lastUpdated: 2026-12-15T16:18:29.875Z
+responseTime: 279
+lastUpdated: 2026-12-16T10:00:18.383Z
 startTime: 2025-03-05T11:18:46.726Z
 generator: Upptime <https://github.com/upptime/upptime>
